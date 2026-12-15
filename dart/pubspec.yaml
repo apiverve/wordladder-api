@@ -1,6 +1,6 @@
 name: apiverve_wordladder
 description: "Word Ladder Generator creates puzzles where players transform one word into another by changing one letter at a time, with each step forming a valid word."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/wordladder?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/wordladder-api/tree/main/dart
 
